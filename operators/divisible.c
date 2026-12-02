@@ -8,4 +8,7 @@ if(((a%6)==0)&&((a%4)==0)) /*checks both divisiblity with 4 and 6 with help of a
 printf("the number %d is divisible by 6",a);
 
 }
+else{
+printf("%d is not divisible by 4 and 6 ",a);
+}
 }
